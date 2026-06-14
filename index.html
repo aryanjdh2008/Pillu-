@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💜 For My Pilluuuu 💜</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Password Screen -->
+    <div id="passwordScreen" class="password-screen">
+        <div class="password-container">
+            <div class="password-content">
+                <h1 class="password-title">💜 Private Website 💜</h1>
+                <p class="password-subtitle">A little corner of the internet made only for you.</p>
+                <div class="password-input-wrapper">
+                    <input 
+                        type="password" 
+                        id="passwordInput" 
+                        class="password-input" 
+                        placeholder="Enter password..."
+                        autocomplete="off"
+                    >
+                    <button class="password-button" id="submitPassword">Enter ✨</button>
+                </div>
+                <p id="passwordError" class="password-error"></p>
+            </div>
+        </div>
+        
+        <!-- Floating hearts on password screen -->
+        <div class="floating-hearts-container"></div>
+    </div>
+
+    <!-- Main Website -->
+    <div id="mainContent" class="main-content" style="display: none;">
+        <!-- Background Music Toggle -->
+        <button id="musicToggle" class="music-toggle" title="Toggle Background Music">
+            🔊 Music
+        </button>
+        <audio id="backgroundMusic" loop>
+            <source src="background-music.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-logo">💜 Pilluuuu 💜</div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Hi Pilluuuu 💜</h1>
+                <p class="hero-subtitle">
+                    This website isn't made of code alone.<br>
+                    It's made of memories, laughter, smiles, chaos, and all the little moments that became special because of you.
+                </p>
+                <button class="hero-button" id="beginButton">✨ Begin Our Story</button>
+            </div>
+            
+            <!-- Floating hearts -->
+            <div class="floating-hearts"></div>
+            <!-- Sparkle effects -->
+            <div class="sparkles-container"></div>
+        </section>
+
+        <!-- Her Journey Section -->
+        <section id="journey" class="journey">
+            <h2 class="section-title">Her Journey 💜</h2>
+            <div class="journey-container">
+                <div class="journey-card">
+                    <img id="beforePhoto" class="journey-image before-image" src="before.jpg" alt="Childhood photo">
+                    <p class="journey-text before-text">From this adorable little girl...</p>
+                </div>
+                
+                <div class="journey-arrow">→</div>
+                
+                <div class="journey-card">
+                    <img id="afterPhoto" class="journey-image after-image" src="after.jpg" alt="Current photo">
+                    <p class="journey-text after-text">to the beautiful person who brightens my world today. 💜</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Memory Gallery Section -->
+        <section id="gallery" class="gallery">
+            <h2 class="section-title">✨ Memory Gallery ✨</h2>
+            
+            <div class="gallery-container">
+                <button class="gallery-nav prev" id="prevGallery">‹</button>
+                
+                <div class="carousel-wrapper">
+                    <div class="carousel" id="carousel">
+                        <!-- Memory cards will be generated here -->
+                    </div>
+                </div>
+                
+                <button class="gallery-nav next" id="nextGallery">›</button>
+            </div>
+            
+            <div class="gallery-dots" id="galleryDots"></div>
+        </section>
+
+        <!-- Reasons I Love You Section -->
+        <section id="reasons" class="reasons">
+            <h2 class="section-title">Reasons I Love You 💜</h2>
+            <div class="reasons-container">
+                <div class="reasons-card glassmorphism">
+                    <p id="randomReason" class="random-reason">Your smile ✨</p>
+                    <button class="reasons-button" id="reasonsButton">💜 Tell Me Why</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Future Bucket List Section -->
+        <section id="bucketList" class="bucket-list">
+            <h2 class="section-title">Our Future Together 🌙</h2>
+            <div class="bucket-list-container">
+                <div class="bucket-item">
+                    <input type="checkbox" id="item1">
+                    <label for="item1">🌅 Watch more sunsets together</label>
+                </div>
+                <div class="bucket-item">
+                    <input type="checkbox" id="item2">
+                    <label for="item2">🍦 Late-night ice cream dates</label>
+                </div>
+                <div class="bucket-item">
+                    <input type="checkbox" id="item3">
+                    <label for="item3">🌊 Beach walks</label>
+                </div>
+                <div class="bucket-item">
+                    <input type="checkbox" id="item4">
+                    <label for="item4">✨ Stargazing</label>
+                </div>
+                <div class="bucket-item">
+                    <input type="checkbox" id="item5">
+                    <label for="item5">📸 More goofy pictures</label>
+                </div>
+                <div class="bucket-item">
+                    <input type="checkbox" id="item6">
+                    <label for="item6">🎬 Movie marathons</label>
+                </div>
+                <div class="bucket-item">
+                    <input type="checkbox" id="item7">
+                    <label for="item7">🚗 Long drives</label>
+                </div>
+                <div class="bucket-item">
+                    <input type="checkbox" id="item8">
+                    <label for="item8">☕ Cute café dates</label>
+                </div>
+                <div class="bucket-item">
+                    <input type="checkbox" id="item9">
+                    <label for="item9">🌙 Late-night talks</label>
+                </div>
+                <div class="bucket-item">
+                    <input type="checkbox" id="item10">
+                    <label for="item10">❤️ Create thousands more memories</label>
+                </div>
+                <div class="bucket-item">
+                    <input type="checkbox" id="item11">
+                    <label for="item11">♾️ Grow old while still teasing each other</label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Letter Section -->
+        <section id="letter" class="love-letter">
+            <h2 class="section-title">💌 A Letter For You</h2>
+            <div class="letter-content glassmorphism">
+                <p class="letter-text">Oyeeeee pilluuuuuu, kaisiiii h tuuuuu???? 💜🥺</p>
+                <p class="letter-text">Thankyou yrrr forrr every smilee of yoursss. Meraaa din bnn jata haiii. ✨</p>
+                <p class="letter-text">Tere sath ek ordinary day bhiiii favourite hojata haii. 💫</p>
+                <p class="letter-text">Tujhee toh pta hi hai... you are my charm 🎀🧿</p>
+                <p class="letter-text">Teri hasi, teri baatein, tera pagalpan, sab kuch mere liye special haiii. 💜</p>
+                <p class="letter-text">Aur ek baat boluuuuu... 👉🏻👈🏻</p>
+                <p class="letter-text">Jab bhi future ke baare mein sochta hu na, usme tu hamesha hoti haiii. 🌙✨</p>
+                <p class="letter-text">Dekhhh ekkk baat boluuuuu...</p>
+                <p class="letter-text" style="font-weight: bold; color: #d4a5ff;">SHAADI TOH TERE SAATH HI KRUNGAA!!! 😤💍💜</p>
+                <p class="letter-text">Aur haan...</p>
+                <p class="letter-text">Thank you for being you.</p>
+                <p class="letter-text">Thank you for making life prettier, happier, and a little more magical every day. ✨🦋</p>
+                <p class="letter-text" style="font-weight: bold; color: #d4a5ff;">I love youuuuu, pilluuuu. 💜♾️</p>
+            </div>
+        </section>
+
+        <!-- Surprise Section -->
+        <section id="surprise" class="surprise">
+            <button class="surprise-button" id="surpriseButton">🎁 Open Surprise</button>
+        </section>
+
+        <!-- Surprise Modal -->
+        <div id="surpriseModal" class="surprise-modal" style="display: none;">
+            <div class="surprise-content">
+                <div class="night-sky"></div>
+                <div class="stars-container"></div>
+                <div class="sparkles-container-surprise"></div>
+                <div class="fireflies-container"></div>
+                
+                <div class="typing-text" id="typingText"></div>
+                <h1 id="surpriseHeading" class="surprise-heading" style="opacity: 0;">💜 I LOVE YOU 💜</h1>
+                
+                <div class="surprise-final" id="surpriseFinal" style="opacity: 0;">
+                    <p>0524 wasn't just a password.</p>
+                    <p>It became one of my favorite chapters.</p>
+                </div>
+                
+                <div class="heart-explosion" id="heartExplosion"></div>
+                
+                <button class="replay-button" id="replayButton" style="opacity: 0;">💜 Replay Our Story</button>
+            </div>
+        </div>
+
+        <!-- Floating hearts throughout the page -->
+        <div class="floating-hearts-bg"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
